@@ -1,0 +1,26 @@
+[
+    {
+        "city": "Birigui",
+        "country": "BR",
+        "temp": 29.04,
+        "tempMax": 29.04,
+        "tempMin": 29.04,
+        "description": "nuvens dispersas",
+        "tempIcon": "03d",
+        "windSpeed": 3.64,
+        "humidity": 29,
+        "searched_at": "2025-11-25T18:25:00+01:00"
+    },
+    {
+        "city": "Araçatuba",
+        "country": "BR",
+        "temp": 28.99,
+        "tempMax": 28.99,
+        "tempMin": 28.99,
+        "description": "nuvens dispersas",
+        "tempIcon": "03d",
+        "windSpeed": 3.01,
+        "humidity": 30,
+        "searched_at": "2025-11-25T18:25:06+01:00"
+    }
+]
